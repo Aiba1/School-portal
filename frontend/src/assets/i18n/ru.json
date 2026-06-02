@@ -1,0 +1,128 @@
+{
+  "common": {
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "add": "Добавить",
+    "loading": "Загрузка...",
+    "noData": "Данные не найдены"
+  },
+  "auth": {
+    "signIn": "Войти",
+    "signOut": "Выйти",
+    "email": "Email",
+    "password": "Пароль",
+    "emailPlaceholder": "Введите email",
+    "passwordPlaceholder": "Введите пароль",
+    "demoAccounts": "Демо аккаунты",
+    "welcomeTitle": "Добро пожаловать в School Portal",
+    "welcomeSubtitle": "Войдите для доступа к панели управления"
+  },
+  "nav": {
+    "home": "Главная",
+    "dashboard": "Панель"
+  },
+  "roles": {
+    "admin": "Админ",
+    "teacher": "Преподаватель",
+    "student": "Студент"
+  },
+  "sessionType": {
+    "lecture": "Лекция",
+    "practice": "Практика"
+  },
+  "days": {
+    "MON": "Понедельник",
+    "TUE": "Вторник",
+    "WED": "Среда",
+    "THU": "Четверг",
+    "FRI": "Пятница",
+    "SAT": "Суббота",
+    "SUN": "Воскресенье"
+  },
+  "dashboard": {
+    "adminTitle": "Панель администратора",
+    "adminSubtitle": "Управление пользователями, расписанием и новостями",
+    "teacherTitle": "Панель преподавателя",
+    "teacherSubtitle": "Просмотр и управление расписанием занятий",
+    "studentTitle": "Панель студента",
+    "studentSubtitle": "Просмотр расписания занятий",
+    "mySchedules": "Мои занятия",
+    "mySchedule": "Моё расписание",
+    "noSchedules": "Нет назначенных занятий",
+    "noSchedulesStudent": "Занятия не найдены",
+    "students": "студентов",
+    "filterByDay": "Фильтр по дню",
+    "allDays": "Все дни"
+  },
+  "schedule": {
+    "className": "Название занятия",
+    "subject": "Предмет",
+    "teacher": "Преподаватель",
+    "day": "День",
+    "dayOfWeek": "День недели",
+    "startTime": "Начало",
+    "endTime": "Конец",
+    "room": "Аудитория",
+    "type": "Тип",
+    "assignStudents": "Назначить студентов",
+    "addSchedule": "Добавить",
+    "addNewSchedule": "Добавить новое занятие"
+  },
+  "users": {
+    "addUser": "Добавить",
+    "addNewUser": "Добавить пользователя",
+    "fullName": "ФИО",
+    "role": "Роль",
+    "teachers": "Преподаватели",
+    "students": "Студенты",
+    "noTeachers": "Преподаватели не найдены",
+    "noStudents": "Студенты не найдены"
+  },
+  "news": {
+    "title": "Заголовок",
+    "content": "Содержание",
+    "latestNews": "Последние новости",
+    "allSchedules": "Все занятия",
+    "addNews": "Добавить",
+    "addNewNews": "Добавить новость",
+    "noNews": "Новости не найдены",
+    "postedBy": "Автор"
+  },
+  "tabs": {
+    "users": "Пользователи",
+    "schedules": "Расписание",
+    "news": "Новости",
+    "cloud": "Облако"
+  },
+  "cloud": {
+    "title": "Облачное хранилище",
+    "comingSoon": "Скоро! Функции загрузки и хранения файлов будут доступны здесь."
+  },
+  "messages": {
+    "userCreated": "Пользователь создан",
+    "userDeleted": "Пользователь удалён",
+    "userCreateFailed": "Ошибка создания пользователя",
+    "userDeleteFailed": "Ошибка удаления пользователя",
+    "scheduleCreated": "Занятие создано",
+    "scheduleDeleted": "Занятие удалено",
+    "scheduleUpdated": "Занятие обновлено",
+    "scheduleCreateFailed": "Ошибка создания занятия",
+    "scheduleDeleteFailed": "Ошибка удаления занятия",
+    "scheduleUpdateFailed": "Ошибка обновления занятия",
+    "newsCreated": "Новость создана",
+    "newsDeleted": "Новость удалена",
+    "newsCreateFailed": "Ошибка создания новости",
+    "newsDeleteFailed": "Ошибка удаления новости",
+    "fillAllFields": "Заполните все поля",
+    "fillRequiredFields": "Заполните все обязательные поля",
+    "confirmDeleteUser": "Вы уверены, что хотите удалить этого пользователя?",
+    "confirmDeleteSchedule": "Вы уверены, что хотите удалить это занятие?",
+    "confirmDeleteNews": "Вы уверены, что хотите удалить эту новость?"
+  },
+  "home": {
+    "title": "Добро пожаловать в School Portal",
+    "subtitle": "Просмотр новостей и расписания"
+  }
+}

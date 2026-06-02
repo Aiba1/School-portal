@@ -1,0 +1,128 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "loading": "Loading...",
+    "noData": "No data found"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "emailPlaceholder": "Enter your email",
+    "passwordPlaceholder": "Enter your password",
+    "demoAccounts": "Demo Accounts",
+    "welcomeTitle": "Welcome to School Portal",
+    "welcomeSubtitle": "Sign in to access your dashboard"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard"
+  },
+  "roles": {
+    "admin": "Admin",
+    "teacher": "Teacher",
+    "student": "Student"
+  },
+  "sessionType": {
+    "lecture": "Lecture",
+    "practice": "Practice"
+  },
+  "days": {
+    "MON": "Monday",
+    "TUE": "Tuesday",
+    "WED": "Wednesday",
+    "THU": "Thursday",
+    "FRI": "Friday",
+    "SAT": "Saturday",
+    "SUN": "Sunday"
+  },
+  "dashboard": {
+    "adminTitle": "Admin Dashboard",
+    "adminSubtitle": "Manage users, schedules, and news posts",
+    "teacherTitle": "Teacher Dashboard",
+    "teacherSubtitle": "View and manage your class schedules",
+    "studentTitle": "Student Dashboard",
+    "studentSubtitle": "View your enrolled class schedules",
+    "mySchedules": "My Schedules",
+    "mySchedule": "My Schedule",
+    "noSchedules": "No schedules assigned to you",
+    "noSchedulesStudent": "No schedules found",
+    "students": "students",
+    "filterByDay": "Filter by Day",
+    "allDays": "All Days"
+  },
+  "schedule": {
+    "className": "Class Name",
+    "subject": "Subject",
+    "teacher": "Teacher",
+    "day": "Day",
+    "dayOfWeek": "Day of Week",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "room": "Room",
+    "type": "Type",
+    "assignStudents": "Assign Students",
+    "addSchedule": "Add Schedule",
+    "addNewSchedule": "Add New Class Schedule"
+  },
+  "users": {
+    "addUser": "Add User",
+    "addNewUser": "Add New User",
+    "fullName": "Full Name",
+    "role": "Role",
+    "teachers": "Teachers",
+    "students": "Students",
+    "noTeachers": "No teachers found",
+    "noStudents": "No students found"
+  },
+  "news": {
+    "title": "Title",
+    "content": "Content",
+    "latestNews": "Latest News",
+    "allSchedules": "All Schedules",
+    "addNews": "Add News",
+    "addNewNews": "Add New News Post",
+    "noNews": "No news posts found",
+    "postedBy": "Posted by"
+  },
+  "tabs": {
+    "users": "Users",
+    "schedules": "Schedules",
+    "news": "News",
+    "cloud": "Cloud"
+  },
+  "cloud": {
+    "title": "Cloud Storage",
+    "comingSoon": "Coming soon! File upload and storage features will be available here."
+  },
+  "messages": {
+    "userCreated": "User created successfully",
+    "userDeleted": "User deleted successfully",
+    "userCreateFailed": "Failed to create user",
+    "userDeleteFailed": "Failed to delete user",
+    "scheduleCreated": "Schedule created successfully",
+    "scheduleDeleted": "Schedule deleted successfully",
+    "scheduleUpdated": "Session updated successfully",
+    "scheduleCreateFailed": "Failed to create schedule",
+    "scheduleDeleteFailed": "Failed to delete schedule",
+    "scheduleUpdateFailed": "Failed to update session",
+    "newsCreated": "News post created successfully",
+    "newsDeleted": "News post deleted successfully",
+    "newsCreateFailed": "Failed to create news post",
+    "newsDeleteFailed": "Failed to delete news post",
+    "fillAllFields": "Please fill in all fields",
+    "fillRequiredFields": "Please fill in all required fields",
+    "confirmDeleteUser": "Are you sure you want to delete this user?",
+    "confirmDeleteSchedule": "Are you sure you want to delete this schedule?",
+    "confirmDeleteNews": "Are you sure you want to delete this news post?"
+  },
+  "home": {
+    "title": "Welcome to School Portal",
+    "subtitle": "View the latest news and schedules"
+  }
+}

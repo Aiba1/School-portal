@@ -1,0 +1,315 @@
+// Global styles for School Portal
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f7fb;
+}
+
+// Custom theme colors
+$primary-dark: #1a1a2e;
+$primary-light: #16213e;
+$accent: #0f3460;
+$text-primary: #333;
+$text-secondary: #666;
+$background: #f5f7fb;
+$card-background: #ffffff;
+$border-color: #e0e0e0;
+$success: #4caf50;
+$warning: #ff9800;
+$danger: #f44336;
+
+// Card styles
+.card {
+  background: $card-background;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+// Button styles
+.btn-primary {
+  background-color: $primary-dark !important;
+  color: white !important;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: lighten($primary-dark, 10%) !important;
+  }
+
+  mat-icon {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.btn-danger {
+  background-color: transparent !important;
+  color: $danger !important;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background-color: rgba($danger, 0.1) !important;
+  }
+}
+
+// Badge styles
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+
+  &.badge-lecture {
+    background-color: #e3f2fd;
+    color: #1976d2;
+  }
+
+  &.badge-practice {
+    background-color: #f3e5f5;
+    color: #7b1fa2;
+  }
+
+  &.badge-teacher {
+    background-color: #e8f5e9;
+    color: #388e3c;
+  }
+
+  &.badge-student {
+    background-color: #fff3e0;
+    color: #f57c00;
+  }
+
+  &.badge-admin {
+    background-color: #fce4ec;
+    color: #c2185b;
+  }
+}
+
+// Form styles
+.form-group {
+  margin-bottom: 16px;
+
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: $text-primary;
+  }
+
+  input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid $border-color;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+
+    &:focus {
+      outline: none;
+      border-color: $accent;
+    }
+  }
+}
+
+// Section title styles
+.section-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: $text-primary;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  mat-icon {
+    color: $text-secondary;
+  }
+}
+
+// List styles
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid $border-color;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+// Schedule card styles
+.schedule-card {
+  background: $card-background;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  .schedule-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+
+    h3 {
+      font-size: 16px;
+      font-weight: 500;
+      margin: 0;
+    }
+  }
+
+  .schedule-subject {
+    color: $text-secondary;
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .schedule-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: $text-secondary;
+
+      mat-icon {
+        font-size: 16px;
+        width: 16px;
+        height: 16px;
+      }
+    }
+  }
+}
+
+.edit-form-block {
+          flex: 1;
+          background: white;
+          border: 1px solid #e0e0e0;
+          border-radius: 8px;
+          padding: 12px;
+          margin-left: 16px;
+
+          .edit-row {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+          }
+
+          .edit-field {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+
+            label {
+              font-size: 11px;
+              color: #666;
+              font-weight: 500;
+            }
+
+            select, input {
+              padding: 6px 10px;
+              border: 1px solid #e0e0e0;
+              border-radius: 6px;
+              font-size: 13px;
+
+              &:focus {
+                outline: none;
+                border-color: #1a1a2e;
+              }
+            }
+          }
+
+          .edit-actions {
+            display: flex;
+            gap: 8px;
+          }
+        }
+// News card styles
+.news-card {
+  background: $card-background;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  .news-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+
+    h3 {
+      font-size: 16px;
+      font-weight: 500;
+      margin: 0;
+    }
+  }
+
+  .news-meta {
+    display: flex;
+    gap: 16px;
+    font-size: 12px;
+    color: $text-secondary;
+    margin-bottom: 12px;
+  }
+
+  .news-content {
+    font-size: 14px;
+    color: $text-primary;
+    line-height: 1.5;
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .card {
+    padding: 16px;
+  }
+
+  .schedule-info {
+    flex-direction: column;
+    gap: 8px !important;
+  }
+}
+
+// Mat form field overrides
+.mat-mdc-form-field {
+  width: 100%;
+}
+
+// Snackbar styles
+.mat-mdc-snack-bar-container {
+  &.success-snackbar {
+    --mdc-snackbar-container-color: #{$success};
+  }
+
+  &.error-snackbar {
+    --mdc-snackbar-container-color: #{$danger};
+  }
+}
